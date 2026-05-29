@@ -140,20 +140,6 @@ python scripts/score_bottlenecks.py assets/sample_bottleneck_nodes.csv --output 
 python scripts/score_companies.py assets/sample_company_scores.csv --output company_scores.csv
 ```
 
-## Push to GitHub
-
-After unzipping:
-
-```bash
-cd serenity-invest-skill
-git init
-git add .
-git commit -m "Initial serenity invest skill"
-git branch -M main
-git remote add origin git@github.com:YOUR_USER/serenity-invest-skill.git
-git push -u origin main
-```
-
 ## Research workflow summary
 
 1. Define the demand shock.
