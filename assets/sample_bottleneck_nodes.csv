@@ -1,0 +1,5 @@
+node,demand_acceleration,supply_inelasticity,expansion_lag,supplier_concentration,qualification_difficulty,technical_difficulty,pricing_power,capital_intensity,notes
+Advanced packaging,5,5,5,5,5,5,4,5,AI accelerators require scarce advanced packaging capacity
+HBM memory,5,5,5,5,4,5,5,5,High bandwidth memory capacity and yields can constrain AI accelerators
+Optical interconnect components,5,4,3,4,4,5,4,3,800G/1.6T AI networks require lasers optical engines and testing
+AI application software,5,1,1,1,1,2,2,1,Fast demand but low physical bottleneck pressure
