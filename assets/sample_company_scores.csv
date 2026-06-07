@@ -1,0 +1,4 @@
+company,ticker,node,node_quality_scaled_1_to_5,revenue_exposure,evidence_quality,awareness_gap,operating_leverage,financial_quality,liquidity_fit,risk_penalty,notes
+Example Hidden Supplier,EHS,Advanced packaging materials,5,4,4,5,4,4,3,5,Illustrative upstream supplier with material bottleneck exposure
+Example Obvious Leader,EOL,HBM memory,5,5,4,2,4,4,5,10,Illustrative well-known supplier with strong exposure but less awareness gap
+Example Concept Stock,ECS,AI application software,2,1,2,4,2,2,4,12,Illustrative low-conviction idea with weak bottleneck linkage

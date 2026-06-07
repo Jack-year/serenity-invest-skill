@@ -6,6 +6,7 @@ venv/
 
 # Generated outputs
 *_scores.csv
+!assets/sample_company_scores.csv
 *.tmp
 
 # OS/editor
